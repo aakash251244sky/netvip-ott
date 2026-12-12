@@ -1,0 +1,8 @@
+{
+  "name": "netvip-ott-cf-pages",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "mongodb": "^6.15.0"
+  }
+}
